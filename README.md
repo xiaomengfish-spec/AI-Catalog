@@ -134,6 +134,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 🔥 Premium/Professional
 - **[PicYep](https://picyep.com)** 🔄 - AI photo generator for realistic headshots, portraits, selfies and social photos
+- **[LilPortrait](https://lilportrait.com)**&#8203; 🔄 - Turn a pet photo into a custom AI portrait with a free preview before paying
 - **[Lunalisa](https://luna-lisa.art)** 🔄 - Prompt-led workspace for AI images and short-form image-to-video
 - **[Raphael AI](https://raphael.app)** 🆓🔄 - Free unlimited AI image generator for product shots, ads, and brand visuals from text prompts
 - **[ChatGPT Images 2.0](https://chatgpt.com)** 🆕🔄 - OpenAI's gpt-image-2 with reasoning and 2K output (April 2026)
