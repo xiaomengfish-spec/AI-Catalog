@@ -1,4 +1,4 @@
-# 🤖 Huge AI Catalog V3.0 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+ # 🤖 Huge AI Catalog V3.0 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 
